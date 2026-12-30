@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <scale factor="1.0" />
+    <item component="ComponentInfo{com.facebook.aura/com.facebook.aura.MainActivity}" drawable="alya" />
+    <item component="ComponentInfo{com.facebook.aura/com.facebook.aura.home.MainActivity}" drawable="alya" />
+    <item component="ComponentInfo{com.facebook.aura/com.facebook.katana.LoginActivity}" drawable="alya" />
+</resources>
